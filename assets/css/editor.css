@@ -1,0 +1,196 @@
+.editor-body {
+    background-color: #F8FAFC;
+    font-family: 'Inter', sans-serif;
+    color: #0F172A;
+    margin: 0;
+    padding: 0;
+}
+
+.editor-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.editor-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1E293B;
+}
+
+.editor-subtitle {
+    color: #64748B;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.editor-subtitle span.yellow-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #FEF08A;
+    border-radius: 50%;
+    border: 1px solid #EAB308;
+}
+
+.editor-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.contract-name-input {
+    padding: 10px 16px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 280px;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.contract-name-input:focus {
+    border-color: #4361EE;
+    box-shadow: 0 0 0 2px rgba(67, 97, 238, 0.1);
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-primary {
+    background-color: #4361EE;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #3651D4;
+}
+
+.btn-secondary {
+    background-color: #FFFFFF;
+    color: #475569;
+    border: 1px solid #CBD5E1;
+}
+
+.btn-secondary:hover {
+    background-color: #F1F5F9;
+}
+
+.document-paper {
+    background-color: white;
+    padding: 60px 80px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    line-height: 1.8;
+    color: #334155;
+    font-size: 15px;
+    margin-bottom: 60px;
+}
+
+.document-paper h2 {
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 24px;
+    color: #0F172A;
+    font-weight: 700;
+}
+
+.document-paper h3 {
+    font-size: 16px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+    color: #1E293B;
+    font-weight: 700;
+}
+
+.document-paper p {
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+.highlight {
+    background-color: #FEF08A;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 500;
+    color: #854D0E;
+    outline: none;
+    display: inline-block;
+    min-width: 50px;
+    text-align: center;
+    border: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+.highlight:focus {
+    background-color: #FDE047;
+    border-color: #EAB308;
+    box-shadow: 0 0 0 2px rgba(234, 179, 8, 0.2);
+}
+
+/* Print Styles */
+@media print {
+
+    .header,
+    .editor-header,
+    .editor-controls,
+    footer,
+    .logo-icon,
+    .header-text,
+    a[href="../index.php"] {
+        display: none !important;
+    }
+
+    body.editor-body {
+        background: white !important;
+        padding: 0 !important;
+    }
+
+    .editor-container {
+        margin: 0 !important;
+        padding: 0 !important;
+        max-width: none !important;
+    }
+
+    .document-paper {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+    }
+
+    .highlight {
+        background-color: transparent !important;
+        border-bottom: 1px solid #ddd !important;
+    }
+}
+
+.highlight[contenteditable="true"]:empty:before {
+    content: attr(data-placeholder);
+    color: #A16207;
+    pointer-events: none;
+    display: block;
+    /* For Firefox */
+}

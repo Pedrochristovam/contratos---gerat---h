@@ -1,0 +1,7 @@
+/database/config.php
+/database/*.json
+/database/*.db
+/actions/*.log
+.DS_Store
+node_modules/
+.env

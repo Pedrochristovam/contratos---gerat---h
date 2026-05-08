@@ -1,0 +1,5 @@
+<?php
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'contratos_gerat');
+define('DB_USER', 'root');
+define('DB_PASS', '');
